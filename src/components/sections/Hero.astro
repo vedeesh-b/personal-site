@@ -3,22 +3,12 @@ import HalftonePortrait from '../ui/HalftonePortrait.astro';
 import LogoLink from '../ui/LogoLink.astro';
 
 const heading = 'Design Engineer building interfaces for humans and machines.';
-const jobs = [
-	{
-		employer: 'bp',
-		link: 'https://www.bp.com/en-GB/about-us/what-we-do/technology',
-		description:
-			"Building bp's design system from the ground up across component design, code implementation and governance. Alongside this, I've contributed agentic component validation mechanisms and AI-assisted brand vector generation.",
-	},
-	{
-		employer: 'Ironbridge',
-		link: 'https://ironbridge.tech/',
-		description:
-			"One of the founding members at Ironbridge working on components, agentic patterns, and interfaces serving AI infrastructure. So far, I've worked on knowledge graphs and enhancing human-agent collaboration between them.",
-	},
-];
-
-const currentJob = jobs[0];
+const currentJob = {
+	employer: 'Ironbridge',
+	link: 'https://ironbridge.tech/',
+	description:
+		"One of the founding members at Ironbridge working on components, agentic patterns, and interfaces serving AI infrastructure. So far, I've worked on knowledge graphs and enhancing human-agent collaboration between them.",
+};
 ---
 
 <section id="hero">
