@@ -9,6 +9,7 @@ import hk from 'flag-icons/flags/4x3/hk.svg?url';
 import id from 'flag-icons/flags/4x3/id.svg?url';
 import india from 'flag-icons/flags/4x3/in.svg?url';
 import jp from 'flag-icons/flags/4x3/jp.svg?url';
+import ma from 'flag-icons/flags/4x3/ma.svg?url';
 import mt from 'flag-icons/flags/4x3/mt.svg?url';
 import mv from 'flag-icons/flags/4x3/mv.svg?url';
 import nl from 'flag-icons/flags/4x3/nl.svg?url';
@@ -44,7 +45,10 @@ export const home: Country = {
 export const travel: TravelYear[] = [
 	{
 		label: '2026',
-		countries: [{ name: 'Albania', flag: al, id: '008', anchor: [20.0, 41.1] }],
+		countries: [
+			{ name: 'Morocco', flag: ma, id: '504', anchor: [-6.3, 31.8] },
+			{ name: 'Albania', flag: al, id: '008', anchor: [20.0, 41.1] },
+		],
 	},
 	{
 		label: '2025',
