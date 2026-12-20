@@ -1,0 +1,42 @@
+---
+// A faint ASCII cloud field behind its parent (see src/lib/asciiField.ts).
+// The parent needs `position: relative` and `isolation: isolate`, so the
+// canvas can sit behind the content without covering anything else.
+// Mark text it should clear around with data-ascii-avoid, and the portrait
+// with data-ascii-portrait.
+---
+
+<canvas class="ascii-field" aria-hidden="true"></canvas>
+
+<script>
+	import { asciiField } from '../../lib/asciiField';
+
+	for (const canvas of document.querySelectorAll<HTMLCanvasElement>(
+		'.ascii-field',
+	)) {
+		if (canvas.parentElement) asciiField(canvas, canvas.parentElement);
+	}
+</script>
+
+<style>
+	.ascii-field {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		z-index: -1;
+		pointer-events: none;
+		opacity: 0;
+		transition: opacity 1.2s var(--ease-out);
+	}
+
+	.ascii-field[data-ready] {
+		opacity: 1;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.ascii-field {
+			transition: none;
+		}
+	}
+</style>
