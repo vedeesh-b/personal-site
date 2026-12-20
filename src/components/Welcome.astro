@@ -2,13 +2,15 @@
 import { ArrowUpRight } from '@lucide/astro';
 import Feed from './sections/Feed.astro';
 import Hero from './sections/Hero.astro';
+import AsciiField from './ui/AsciiField.astro';
 ---
 
 <div id="container">
+	<AsciiField />
 	<main>
 		<Hero />
 		<div>
-			<span class="header">
+			<span class="header" data-ascii-avoid>
 				Projects{' '}
 				[<a href="/projects" aria-label="See all projects"
 					>See All<ArrowUpRight size={16} /></a
@@ -21,6 +23,9 @@ import Hero from './sections/Hero.astro';
 
 <style>
 	#container {
+		/* The background field sits behind the content but inside this box. */
+		position: relative;
+		isolation: isolate;
 		width: 100%;
 		box-sizing: border-box;
 		padding: var(--page-padding-y) var(--page-padding-x);

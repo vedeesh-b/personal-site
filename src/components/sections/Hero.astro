@@ -14,18 +14,18 @@ const currentJob = {
 <section id="hero">
 	<div class="hero-text">
 		<div class="meta-blocks">
-			<span>Vedeesh Bali</span>
-			<span
+			<span data-ascii-avoid>Vedeesh Bali</span>
+			<span data-ascii-avoid
 				>Design Engineer @ <LogoLink href={currentJob.link}
 					>{currentJob.employer}</LogoLink
 				></span
 			>
-			<span>London, United Kingdom</span>
+			<span data-ascii-avoid>London, United Kingdom</span>
 		</div>
 		<div>
 			<!-- Each word in a span so the particle effect can find it, however
 			     the line wraps. -->
-			<h1 id="hero-heading">
+			<h1 id="hero-heading" data-ascii-avoid>
 				{
 					heading
 						.split(' ')
@@ -33,6 +33,7 @@ const currentJob = {
 				}
 			</h1>
 			<p
+				data-ascii-avoid
 				style="max-width: 36ch; font-size: 17px; line-height: 22px; letter-spacing: -0.4px"
 			>
 				{currentJob.description}
@@ -40,7 +41,7 @@ const currentJob = {
 		</div>
 		<!-- <ProjectFolder /> -->
 	</div>
-	<div class="hero-grid">
+	<div class="hero-grid" data-ascii-portrait>
 		<HalftonePortrait
 			label="Portrait of Vedeesh painted in the style of Van Gogh's 1889 self-portrait, drawn as a halftone of brushstroke dashes"
 			interactive
